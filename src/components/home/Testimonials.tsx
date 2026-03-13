@@ -6,19 +6,19 @@ const testimonials = [
   {
     name: "Marie Dupont",
     location: "Paris, France",
-    text: "An absolute gem in Ziguinchor! The staff went above and beyond to make our stay memorable. The garden is breathtaking and the restaurant serves incredible food.",
+    text: "Un véritable joyau à Ziguinchor ! Le personnel a tout fait pour rendre notre séjour mémorable. Le jardin est à couper le souffle et le restaurant sert une cuisine incroyable.",
     rating: 5,
   },
   {
     name: "James O'Brien",
-    location: "London, UK",
-    text: "Perfect for a business trip. The rooms are comfortable, WiFi is reliable, and the meeting facilities are excellent. The free airport shuttle was a wonderful touch.",
+    location: "Londres, Royaume-Uni",
+    text: "Parfait pour un voyage d'affaires. Les chambres sont confortables, le WiFi est fiable et les installations de réunion sont excellentes. Le service 24h/24 était très appréciable.",
     rating: 5,
   },
   {
     name: "Amadou Diallo",
-    location: "Dakar, Senegal",
-    text: "A perfect family getaway. The kids loved the pool, and we appreciated the peaceful atmosphere. The staff speaks both French and English fluently.",
+    location: "Dakar, Sénégal",
+    text: "Une escapade familiale parfaite. Les enfants ont adoré la piscine et nous avons apprécié l'atmosphère paisible. Le personnel parle couramment français et anglais.",
     rating: 5,
   },
 ];
@@ -28,8 +28,8 @@ export function Testimonials() {
     <section className="section-padding bg-primary">
       <div className="container-hotel">
         <SectionHeading
-          title="Guest Experiences"
-          subtitle="What our visitors say about their stay"
+          title="Expériences de nos Clients"
+          subtitle="Ce que nos visiteurs disent de leur séjour"
           light
         />
         

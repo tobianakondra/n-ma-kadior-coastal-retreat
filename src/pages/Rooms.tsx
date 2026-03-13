@@ -15,32 +15,32 @@ import roomImage from "@/assets/room-deluxe.jpg";
 
 const roomTypes = [
   {
-    name: "Standard Room",
-    description: "Comfortable and cozy, perfect for solo travelers or couples seeking a peaceful retreat.",
-    price: "From $85/night",
+    name: "Chambre Standard",
+    description: "Confortable et accueillante, parfaite pour les voyageurs solo ou les couples en quête de tranquillité.",
+    price: "À partir de 85$/nuit",
     image: roomImage,
   },
   {
-    name: "Deluxe Room",
-    description: "Spacious accommodation with premium amenities and stunning garden views.",
-    price: "From $120/night",
+    name: "Chambre Deluxe",
+    description: "Hébergement spacieux avec équipements premium et vue imprenable sur le jardin.",
+    price: "À partir de 120$/nuit",
     image: roomImage,
   },
   {
-    name: "Family Suite",
-    description: "Generous space for families, featuring separate living area and extra bedding options.",
-    price: "From $180/night",
+    name: "Suite Familiale",
+    description: "Espace généreux pour les familles, avec coin salon séparé et options de couchage supplémentaires.",
+    price: "À partir de 180$/nuit",
     image: roomImage,
   },
 ];
 
 const amenities = [
-  { icon: TreePalm, label: "Garden View" },
-  { icon: Wind, label: "Air Conditioning" },
-  { icon: Tv, label: "Flat-Screen TV" },
-  { icon: Bath, label: "Private Bathroom" },
-  { icon: Briefcase, label: "Work Desk" },
-  { icon: DoorOpen, label: "Private Terrace" },
+  { icon: TreePalm, label: "Vue sur Jardin" },
+  { icon: Wind, label: "Climatisation" },
+  { icon: Tv, label: "TV Écran Plat" },
+  { icon: Bath, label: "Salle de Bain Privée" },
+  { icon: Briefcase, label: "Bureau de Travail" },
+  { icon: DoorOpen, label: "Terrasse Privée" },
 ];
 
 const Rooms = () => {
@@ -58,7 +58,7 @@ const Rooms = () => {
             transition={{ duration: 0.6 }}
             className="heading-display text-primary-foreground mb-4"
           >
-            Our Rooms
+            Nos Chambres
           </motion.h1>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -66,7 +66,7 @@ const Rooms = () => {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="text-primary-foreground/80 text-lg max-w-xl mx-auto"
           >
-            Elegant accommodations designed for your comfort
+            Hébergements élégants conçus pour votre confort
           </motion.p>
         </div>
       </section>
@@ -75,8 +75,8 @@ const Rooms = () => {
       <section className="section-padding bg-secondary">
         <div className="container-hotel">
           <SectionHeading
-            title="Room Amenities"
-            subtitle="Every room comes equipped with modern amenities for a comfortable stay"
+            title="Équipements des Chambres"
+            subtitle="Chaque chambre est équipée d'équipements modernes pour un séjour confortable"
           />
           
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6">
@@ -103,8 +103,8 @@ const Rooms = () => {
       <section className="section-padding">
         <div className="container-hotel">
           <SectionHeading
-            title="Choose Your Room"
-            subtitle="Select the perfect accommodation for your stay"
+            title="Choisissez Votre Chambre"
+            subtitle="Sélectionnez l'hébergement parfait pour votre séjour"
           />
           
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -142,7 +142,7 @@ const Rooms = () => {
                       {room.price}
                     </span>
                     <Link to="/contact" className="btn-primary text-sm py-2 px-4">
-                      Book Now
+                      Réserver
                     </Link>
                   </div>
                 </div>
@@ -162,13 +162,13 @@ const Rooms = () => {
             className="max-w-2xl mx-auto"
           >
             <h2 className="heading-section text-primary-foreground mb-6">
-              Need Help Choosing?
+              Besoin d'Aide pour Choisir ?
             </h2>
             <p className="text-primary-foreground/80 text-lg mb-8">
-              Contact our team and we'll help you find the perfect room for your needs.
+              Contactez notre équipe et nous vous aiderons à trouver la chambre parfaite pour vos besoins.
             </p>
             <Link to="/contact" className="btn-accent">
-              Contact Us
+              Nous Contacter
             </Link>
           </motion.div>
         </div>

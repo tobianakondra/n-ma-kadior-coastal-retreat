@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#e8d5b7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#d4a574;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="palmGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#4CAF50;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2E7D32;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background circle -->
+  <circle cx="50" cy="50" r="48" fill="url(#bgGradient)"/>
+  
+  <!-- Trunk -->
+  <path d="M 48 85 Q 48 65, 49 50 Q 50 35, 49 25" 
+        fill="none" 
+        stroke="#8B6F47" 
+        stroke-width="5" 
+        stroke-linecap="round"/>
+  
+  <!-- Palm leaves - more visible and vibrant -->
+  <!-- Left leaf 1 -->
+  <path d="M 49 25 Q 30 20, 12 15 Q 18 18, 25 20 Q 37 23, 49 25" 
+        fill="#4CAF50" 
+        stroke="#2E7D32" 
+        stroke-width="1"/>
+  
+  <!-- Left leaf 2 -->
+  <path d="M 49 25 Q 35 30, 18 42 Q 25 38, 32 34 Q 41 29, 49 25" 
+        fill="#66BB6A" 
+        stroke="#2E7D32" 
+        stroke-width="1"/>
+  
+  <!-- Center left leaf -->
+  <path d="M 49 25 Q 38 35, 22 55 Q 28 48, 35 42 Q 43 32, 49 25" 
+        fill="#81C784" 
+        stroke="#2E7D32" 
+        stroke-width="1"/>
+  
+  <!-- Right leaf 1 -->
+  <path d="M 49 25 Q 68 20, 86 15 Q 80 18, 73 20 Q 61 23, 49 25" 
+        fill="#4CAF50" 
+        stroke="#2E7D32" 
+        stroke-width="1"/>
+  
+  <!-- Right leaf 2 -->
+  <path d="M 49 25 Q 63 30, 80 42 Q 73 38, 66 34 Q 57 29, 49 25" 
+        fill="#66BB6A" 
+        stroke="#2E7D32" 
+        stroke-width="1"/>
+  
+  <!-- Center right leaf -->
+  <path d="M 49 25 Q 60 35, 76 55 Q 70 48, 63 42 Q 55 32, 49 25" 
+        fill="#81C784" 
+        stroke="#2E7D32" 
+        stroke-width="1"/>
+  
+  <!-- Top center leaf -->
+  <path d="M 49 25 Q 47 12, 49 8 Q 51 12, 49 25" 
+        fill="#4CAF50" 
+        stroke="#2E7D32" 
+        stroke-width="1"/>
+  
+  <!-- Additional top leaves for fullness -->
+  <path d="M 49 25 Q 42 15, 35 10 Q 40 14, 45 18 Q 47 21, 49 25" 
+        fill="#66BB6A" 
+        stroke="#2E7D32" 
+        stroke-width="1"/>
+  
+  <path d="M 49 25 Q 56 15, 63 10 Q 58 14, 53 18 Q 51 21, 49 25" 
+        fill="#66BB6A" 
+        stroke="#2E7D32" 
+        stroke-width="1"/>
+</svg>

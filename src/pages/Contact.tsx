@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
 import { Layout } from "@/components/layout/Layout";
-import { MapPin, Phone, Mail, Clock, Plane, Send } from "lucide-react";
+import { MapPin, Phone, Mail, Clock, Send } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
 
 const Contact = () => {
@@ -23,8 +23,8 @@ const Contact = () => {
     await new Promise(resolve => setTimeout(resolve, 1000));
     
     toast({
-      title: "Message Sent!",
-      description: "Thank you for contacting us. We'll respond within 24 hours.",
+      title: "Message Envoyé !",
+      description: "Merci de nous avoir contactés. Nous répondrons dans les 24 heures.",
     });
     
     setFormData({ name: "", email: "", phone: "", subject: "", message: "" });
@@ -46,7 +46,7 @@ const Contact = () => {
             transition={{ duration: 0.6 }}
             className="heading-display text-primary-foreground mb-4"
           >
-            Contact Us
+            Nous Contacter
           </motion.h1>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -54,7 +54,7 @@ const Contact = () => {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="text-primary-foreground/80 text-lg max-w-xl mx-auto"
           >
-            We're here to help with your booking or any questions
+            Nous sommes là pour vous aider avec votre réservation ou toute question
           </motion.p>
         </div>
       </section>
@@ -71,10 +71,10 @@ const Contact = () => {
               className="lg:col-span-2 space-y-8"
             >
               <div>
-                <h2 className="heading-card mb-6">Get in Touch</h2>
+                <h2 className="heading-card mb-6">Prendre Contact</h2>
                 <p className="text-muted-foreground">
-                  Have questions about your stay? Need to arrange airport transfer? 
-                  We're happy to assist you.
+                  Vous avez des questions sur votre séjour ? Besoin d'informations sur nos services ? 
+                  Nous sommes heureux de vous aider.
                 </p>
               </div>
 
@@ -84,10 +84,10 @@ const Contact = () => {
                     <MapPin size={22} />
                   </div>
                   <div>
-                    <h4 className="font-semibold mb-1">Address</h4>
+                    <h4 className="font-semibold mb-1">Adresse</h4>
                     <p className="text-muted-foreground">
                       Rue de la Paix<br />
-                      Ziguinchor, Senegal
+                      Ziguinchor, Sénégal
                     </p>
                   </div>
                 </div>
@@ -97,7 +97,7 @@ const Contact = () => {
                     <Phone size={22} />
                   </div>
                   <div>
-                    <h4 className="font-semibold mb-1">Phone</h4>
+                    <h4 className="font-semibold mb-1">Téléphone</h4>
                     <a href="tel:+221338821234" className="text-muted-foreground hover:text-foreground transition-colors">
                       +221 33 882 1234
                     </a>
@@ -121,9 +121,9 @@ const Contact = () => {
                     <Clock size={22} />
                   </div>
                   <div>
-                    <h4 className="font-semibold mb-1">Reception Hours</h4>
+                    <h4 className="font-semibold mb-1">Heures de Réception</h4>
                     <p className="text-muted-foreground">
-                      24 hours / 7 days
+                      24 heures / 7 jours
                     </p>
                   </div>
                 </div>
@@ -132,16 +132,16 @@ const Contact = () => {
               {/* Airport Shuttle Info */}
               <div className="p-6 rounded-xl bg-secondary">
                 <div className="flex items-center gap-3 mb-4">
-                  <Plane className="text-accent" size={24} />
-                  <h4 className="font-serif text-lg font-semibold">Airport Shuttle</h4>
+                  <Clock className="text-accent" size={24} />
+                  <h4 className="font-serif text-lg font-semibold">Service 24h/24</h4>
                 </div>
                 <p className="text-muted-foreground text-sm mb-4">
-                  We offer complimentary airport pick-up and drop-off service. 
-                  Please include your flight details when booking.
+                  Notre réception est disponible 24 heures sur 24 pour répondre à tous vos besoins 
+                  et assurer votre confort à tout moment.
                 </p>
                 <p className="text-sm">
-                  <span className="font-medium">Ziguinchor Airport:</span>{" "}
-                  <span className="text-muted-foreground">~15 min drive</span>
+                  <span className="font-medium">Assistance :</span>{" "}
+                  <span className="text-muted-foreground">Disponible jour et nuit</span>
                 </p>
               </div>
             </motion.div>
@@ -154,13 +154,13 @@ const Contact = () => {
               className="lg:col-span-3"
             >
               <div className="card-hotel p-6 md:p-8">
-                <h3 className="heading-card mb-6">Send a Message</h3>
+                <h3 className="heading-card mb-6">Envoyer un Message</h3>
                 
                 <form onSubmit={handleSubmit} className="space-y-5">
                   <div className="grid sm:grid-cols-2 gap-5">
                     <div>
                       <label htmlFor="name" className="block text-sm font-medium mb-2">
-                        Full Name *
+                        Nom Complet *
                       </label>
                       <input
                         type="text"
@@ -170,7 +170,7 @@ const Contact = () => {
                         value={formData.name}
                         onChange={handleChange}
                         className="w-full px-4 py-3 rounded-lg border border-border bg-background focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-colors"
-                        placeholder="Your name"
+                        placeholder="Votre nom"
                       />
                     </div>
                     <div>
@@ -185,7 +185,7 @@ const Contact = () => {
                         value={formData.email}
                         onChange={handleChange}
                         className="w-full px-4 py-3 rounded-lg border border-border bg-background focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-colors"
-                        placeholder="your@email.com"
+                        placeholder="votre@email.com"
                       />
                     </div>
                   </div>
@@ -193,7 +193,7 @@ const Contact = () => {
                   <div className="grid sm:grid-cols-2 gap-5">
                     <div>
                       <label htmlFor="phone" className="block text-sm font-medium mb-2">
-                        Phone Number
+                        Numéro de Téléphone
                       </label>
                       <input
                         type="tel"
@@ -207,7 +207,7 @@ const Contact = () => {
                     </div>
                     <div>
                       <label htmlFor="subject" className="block text-sm font-medium mb-2">
-                        Subject *
+                        Sujet *
                       </label>
                       <select
                         id="subject"
@@ -217,12 +217,12 @@ const Contact = () => {
                         onChange={handleChange}
                         className="w-full px-4 py-3 rounded-lg border border-border bg-background focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-colors"
                       >
-                        <option value="">Select a subject</option>
-                        <option value="booking">Room Booking</option>
-                        <option value="airport">Airport Shuttle</option>
-                        <option value="restaurant">Restaurant Reservation</option>
-                        <option value="event">Events & Meetings</option>
-                        <option value="other">General Inquiry</option>
+                        <option value="">Sélectionner un sujet</option>
+                        <option value="booking">Réservation de Chambre</option>
+                        <option value="services">Services de l'Hôtel</option>
+                        <option value="restaurant">Réservation Restaurant</option>
+                        <option value="event">Événements & Réunions</option>
+                        <option value="other">Demande Générale</option>
                       </select>
                     </div>
                   </div>
@@ -239,7 +239,7 @@ const Contact = () => {
                       value={formData.message}
                       onChange={handleChange}
                       className="w-full px-4 py-3 rounded-lg border border-border bg-background focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-colors resize-none"
-                      placeholder="Tell us about your inquiry, preferred dates, number of guests..."
+                      placeholder="Parlez-nous de votre demande, dates préférées, nombre d'invités..."
                     />
                   </div>
 
@@ -249,11 +249,11 @@ const Contact = () => {
                     className="btn-primary w-full sm:w-auto flex items-center justify-center gap-2 disabled:opacity-70"
                   >
                     {isSubmitting ? (
-                      "Sending..."
+                      "Envoi en cours..."
                     ) : (
                       <>
                         <Send size={18} />
-                        Send Message
+                        Envoyer le Message
                       </>
                     )}
                   </button>
@@ -264,17 +264,18 @@ const Contact = () => {
         </div>
       </section>
 
-      {/* Map Placeholder */}
-      <section className="h-[400px] bg-secondary relative">
-        <div className="absolute inset-0 flex items-center justify-center">
-          <div className="text-center">
-            <MapPin size={48} className="mx-auto mb-4 text-primary/50" />
-            <p className="text-muted-foreground">
-              Interactive map would be displayed here<br />
-              <span className="text-sm">Ziguinchor, Senegal</span>
-            </p>
-          </div>
-        </div>
+      {/* Map */}
+      <section className="h-[400px] bg-secondary relative overflow-hidden">
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1036.613822628234!2d-16.275921256660613!3d12.566548106985675!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xee793e80d899a7d%3A0xdbb60312cf25259d!2sH%C3%B4tel%20N%C3%A9ma%20Kadior%2C%20Ziguinchor!5e1!3m2!1sen!2ssn!4v1773435430044!5m2!1sen!2ssn" 
+          width="100%" 
+          height="100%" 
+          style={{ border: 0 }} 
+          allowFullScreen={true}
+          loading="lazy" 
+          referrerPolicy="no-referrer-when-downgrade"
+          title="Localisation Hôtel Néma Kadior"
+        />
       </section>
     </Layout>
   );

@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
-import poolImage from "@/assets/pool-garden.jpg";
+import poolImage from "@/assets/coolest.webp";
 
 export function Introduction() {
   return (
@@ -35,29 +35,29 @@ export function Introduction() {
             className="space-y-6"
           >
             <span className="text-accent font-medium tracking-wide uppercase text-sm">
-              About Our Hotel
+              À Propos de Notre Hôtel
             </span>
             <h2 className="heading-section">
-              A Tropical Haven in the Heart of Casamance
+              Un Havre Tropical au Cœur de la Casamance
             </h2>
             <div className="space-y-4 text-muted-foreground text-body-lg">
               <p>
-                Nestled in the vibrant city of Ziguinchor, Hôtel Néma Kadior offers a 
-                perfect blend of traditional Senegalese warmth and modern luxury. Our 
-                boutique hotel provides an intimate escape surrounded by lush tropical gardens.
+                Niché dans la ville animée de Ziguinchor, l'Hôtel Néma Kadior offre un 
+                mélange parfait de chaleur sénégalaise traditionnelle et de luxe moderne. Notre 
+                hôtel boutique offre une évasion intime entourée de jardins tropicaux luxuriants.
               </p>
               <p>
-                Whether you're here for business or leisure, our dedicated staff ensures 
-                every moment of your stay is memorable. From our refreshing pool to our 
-                exquisite restaurant, experience the best of Senegalese hospitality.
+                Que vous soyez ici pour affaires ou pour le plaisir, notre personnel dévoué s'assure 
+                que chaque moment de votre séjour soit mémorable. De notre piscine rafraîchissante à notre 
+                restaurant exquis, découvrez le meilleur de l'hospitalité sénégalaise.
               </p>
             </div>
             <div className="flex flex-col sm:flex-row gap-4 pt-2">
               <Link to="/about" className="btn-primary text-center">
-                Learn More
+                En Savoir Plus
               </Link>
               <Link to="/rooms" className="btn-secondary text-center">
-                View Rooms
+                Voir les Chambres
               </Link>
             </div>
           </motion.div>

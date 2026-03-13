@@ -3,29 +3,29 @@ import { Layout } from "@/components/layout/Layout";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Heart, Users, Leaf, Award } from "lucide-react";
 import { Link } from "react-router-dom";
-import heroImage from "@/assets/hero-hotel.jpg";
-import poolImage from "@/assets/pool-garden.jpg";
+import heroImage from "@/assets/about-artguru.png";
+import poolImage from "@/assets/wmremove-about2.png";
 
 const values = [
   {
     icon: Heart,
-    title: "Genuine Hospitality",
-    description: "We treat every guest as family, ensuring warmth and care throughout your stay.",
+    title: "Hospitalité Authentique",
+    description: "Nous traitons chaque client comme un membre de la famille, assurant chaleur et attention tout au long de votre séjour.",
   },
   {
     icon: Leaf,
-    title: "Harmony with Nature",
-    description: "Our hotel is designed to coexist beautifully with the tropical environment.",
+    title: "Harmonie avec la Nature",
+    description: "Notre hôtel est conçu pour coexister harmonieusement avec l'environnement tropical.",
   },
   {
     icon: Users,
-    title: "Local Excellence",
-    description: "Our team brings authentic Senegalese warmth and professional expertise.",
+    title: "Excellence Locale",
+    description: "Notre équipe apporte la chaleur sénégalaise authentique et une expertise professionnelle.",
   },
   {
     icon: Award,
-    title: "Quality Commitment",
-    description: "From linens to cuisine, we maintain the highest standards in everything.",
+    title: "Engagement Qualité",
+    description: "Du linge à la cuisine, nous maintenons les plus hauts standards en tout.",
   },
 ];
 
@@ -44,7 +44,7 @@ const About = () => {
             transition={{ duration: 0.6 }}
             className="heading-display text-primary-foreground mb-4"
           >
-            About Us
+            À Propos
           </motion.h1>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -52,7 +52,7 @@ const About = () => {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="text-primary-foreground/80 text-lg max-w-xl mx-auto"
           >
-            Discover the story behind Hôtel Néma Kadior
+            Découvrez l'histoire de l'Hôtel Néma Kadior
           </motion.p>
         </div>
       </section>
@@ -68,28 +68,27 @@ const About = () => {
               className="space-y-6"
             >
               <span className="text-accent font-medium tracking-wide uppercase text-sm">
-                Our Story
+                Notre Histoire
               </span>
               <h2 className="heading-section">
-                A Sanctuary in the Heart of Ziguinchor
+                Un Sanctuaire au Cœur de Ziguinchor
               </h2>
               <div className="space-y-4 text-muted-foreground text-body-lg">
                 <p>
-                  Hôtel Néma Kadior was born from a dream to create a haven where travelers 
-                  could experience the true essence of Senegalese hospitality. Nestled in the 
-                  vibrant city of Ziguinchor, our boutique hotel offers an escape from the 
-                  ordinary.
+                  L'Hôtel Néma Kadior est né d'un rêve de créer un havre où les voyageurs 
+                  pourraient découvrir la véritable essence de l'hospitalité sénégalaise. Niché dans la 
+                  ville animée de Ziguinchor, notre hôtel boutique offre une évasion de l'ordinaire.
                 </p>
                 <p>
-                  "Néma Kadior" draws its name from the local Diola language, embodying the 
-                  spirit of welcome and peace that defines our approach to hospitality. Every 
-                  detail of our hotel has been thoughtfully designed to provide comfort while 
-                  celebrating our cultural heritage.
+                  "Néma Kadior" tire son nom de la langue diola locale, incarnant l'esprit 
+                  d'accueil et de paix qui définit notre approche de l'hospitalité. Chaque 
+                  détail de notre hôtel a été soigneusement conçu pour offrir confort tout en 
+                  célébrant notre patrimoine culturel.
                 </p>
                 <p>
-                  Today, we continue to uphold our founding vision: to provide exceptional 
-                  accommodation, genuine warmth, and memorable experiences for every guest 
-                  who walks through our doors.
+                  Aujourd'hui, nous continuons à maintenir notre vision fondatrice : offrir un 
+                  hébergement exceptionnel, une chaleur authentique et des expériences mémorables pour chaque client 
+                  qui franchit nos portes.
                 </p>
               </div>
             </motion.div>
@@ -113,8 +112,8 @@ const About = () => {
       <section className="section-padding bg-secondary">
         <div className="container-hotel">
           <SectionHeading
-            title="Our Values"
-            subtitle="The principles that guide everything we do"
+            title="Nos Valeurs"
+            subtitle="Les principes qui guident tout ce que nous faisons"
           />
           
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
@@ -160,25 +159,29 @@ const About = () => {
               className="order-1 lg:order-2 space-y-6"
             >
               <h2 className="heading-section">
-                What Makes Us Special
+                Ce Qui Nous Rend Spéciaux
               </h2>
               <div className="space-y-4">
                 {[
                   {
-                    title: "Comfortable Rooms",
-                    text: "Modern amenities meet traditional elegance in our thoughtfully designed accommodations.",
+                    title: "Chambres Confortables",
+                    text: "Les équipements modernes rencontrent l'élégance traditionnelle dans nos hébergements soigneusement conçus.",
                   },
                   {
-                    title: "Friendly Staff",
-                    text: "Our multilingual team is dedicated to making your stay exceptional.",
+                    title: "Personnel Amical",
+                    text: "Notre équipe multilingue se consacre à rendre votre séjour exceptionnel.",
                   },
                   {
-                    title: "Relaxing Environment",
-                    text: "Unwind by the pool or stroll through our lush tropical gardens.",
+                    title: "Environnement Relaxant",
+                    text: "Détendez-vous au bord de la piscine ou promenez-vous dans nos jardins tropicaux luxuriants.",
                   },
                   {
-                    title: "Prime Location",
-                    text: "Perfectly situated in Ziguinchor with easy access to local attractions.",
+                    title: "Emplacement Privilégié",
+                    text: "Parfaitement situé à Ziguinchor avec un accès facile aux attractions locales.",
+                  },
+                  {
+                    title: "Prix Abordables",
+                    text: "Des chambres de qualité à des tarifs accessibles pour tous les budgets.",
                   },
                 ].map((item) => (
                   <div key={item.title} className="flex gap-4">
@@ -205,17 +208,17 @@ const About = () => {
             className="max-w-2xl mx-auto"
           >
             <h2 className="heading-section text-primary-foreground mb-6">
-              Experience Néma Kadior
+              Découvrir Néma Kadior
             </h2>
             <p className="text-primary-foreground/80 text-lg mb-8">
-              We invite you to be our guest and discover the warmth of Senegalese hospitality.
+              Nous vous invitons à être notre invité et à découvrir la chaleur de l'hospitalité sénégalaise.
             </p>
             <div className="flex flex-col sm:flex-row justify-center gap-4">
               <Link to="/contact" className="btn-accent">
-                Book Your Stay
+                Réserver Votre Séjour
               </Link>
               <Link to="/rooms" className="btn-secondary bg-primary-foreground/10 text-primary-foreground border-primary-foreground/30 hover:bg-primary-foreground/20">
-                View Rooms
+                Voir les Chambres
               </Link>
             </div>
           </motion.div>

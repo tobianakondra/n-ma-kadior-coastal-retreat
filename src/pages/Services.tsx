@@ -9,7 +9,6 @@ import {
   TreePalm,
   SunMedium,
   Wifi,
-  Plane,
   Car,
   Users,
   Radio,
@@ -19,59 +18,59 @@ import {
   Shield,
   Languages
 } from "lucide-react";
-import poolImage from "@/assets/pool-garden.jpg";
+import poolImage from "@/assets/pool.jpg";
 
 const serviceCategories = [
   {
-    title: "Food & Drink",
+    title: "Restauration",
     icon: UtensilsCrossed,
     services: [
-      { icon: UtensilsCrossed, label: "On-site Restaurant" },
+      { icon: UtensilsCrossed, label: "Restaurant sur Place" },
       { icon: Wine, label: "Bar" },
-      { icon: Coffee, label: "Continental Breakfast" },
+      { icon: Coffee, label: "Petit-Déjeuner Continental" },
     ],
   },
   {
-    title: "Recreation",
+    title: "Loisirs",
     icon: Waves,
     services: [
-      { icon: Waves, label: "Outdoor Swimming Pool" },
-      { icon: TreePalm, label: "Garden" },
-      { icon: SunMedium, label: "Sun Terrace" },
+      { icon: Waves, label: "Piscine Extérieure" },
+      { icon: TreePalm, label: "Jardin" },
+      { icon: SunMedium, label: "Terrasse Ensoleillée" },
     ],
   },
   {
-    title: "Connectivity",
+    title: "Connectivité",
     icon: Wifi,
     services: [
-      { icon: Wifi, label: "Free Wi-Fi Throughout" },
+      { icon: Wifi, label: "Wi-Fi Gratuit Partout" },
     ],
   },
   {
-    title: "Transportation",
-    icon: Plane,
+    title: "Transport",
+    icon: Car,
     services: [
-      { icon: Plane, label: "Free Airport Shuttle" },
-      { icon: Car, label: "On-site Parking" },
+      { icon: Car, label: "Parking sur Place" },
+      { icon: Car, label: "Accès Facile" },
     ],
   },
   {
-    title: "Business",
+    title: "Affaires",
     icon: Users,
     services: [
-      { icon: Users, label: "Meeting & Banquet Facilities" },
-      { icon: Radio, label: "Wireless Internet" },
+      { icon: Users, label: "Salles de Réunion et Banquet" },
+      { icon: Radio, label: "Internet Sans Fil" },
     ],
   },
   {
-    title: "Guest Services",
+    title: "Services aux Clients",
     icon: Clock,
     services: [
-      { icon: Clock, label: "24-hour Front Desk" },
-      { icon: Briefcase, label: "Luggage Storage" },
-      { icon: Sparkles, label: "Daily Housekeeping" },
-      { icon: Shield, label: "24-hour Security" },
-      { icon: Languages, label: "Multilingual Staff (FR/EN)" },
+      { icon: Clock, label: "Réception 24h/24" },
+      { icon: Briefcase, label: "Consigne à Bagages" },
+      { icon: Sparkles, label: "Ménage Quotidien" },
+      { icon: Shield, label: "Sécurité 24h/24" },
+      { icon: Languages, label: "Personnel Multilingue (FR/EN)" },
     ],
   },
 ];
@@ -91,7 +90,7 @@ const Services = () => {
             transition={{ duration: 0.6 }}
             className="heading-display text-primary-foreground mb-4"
           >
-            Services & Facilities
+            Services & Équipements
           </motion.h1>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -99,7 +98,7 @@ const Services = () => {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="text-primary-foreground/80 text-lg max-w-xl mx-auto"
           >
-            Everything you need for a perfect stay
+            Tout ce dont vous avez besoin pour un séjour parfait
           </motion.p>
         </div>
       </section>
@@ -138,7 +137,7 @@ const Services = () => {
         </div>
       </section>
 
-      {/* Highlight Feature: Airport Shuttle */}
+      {/* Highlight Feature: 24/7 Service */}
       <section className="section-padding bg-secondary">
         <div className="container-hotel">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
@@ -149,23 +148,23 @@ const Services = () => {
               className="space-y-6"
             >
               <div className="inline-flex items-center gap-2 text-accent font-medium">
-                <Plane size={20} />
-                <span className="uppercase tracking-wide text-sm">Complimentary Service</span>
+                <Clock size={20} />
+                <span className="uppercase tracking-wide text-sm">Service Gratuit</span>
               </div>
               <h2 className="heading-section">
-                Free Airport Shuttle
+                Service 24h/24
               </h2>
               <p className="text-muted-foreground text-body-lg">
-                Start your journey stress-free with our complimentary airport shuttle service. 
-                We offer both pick-up and drop-off, ensuring a smooth transition from your 
-                flight to our hotel and back.
+                Profitez d'un service d'accueil et d'assistance disponible 24 heures sur 24. 
+                Notre équipe dévouée est toujours prête à répondre à vos besoins et à assurer 
+                votre confort à tout moment de la journée ou de la nuit.
               </p>
               <ul className="space-y-3">
                 {[
-                  "Available for all guests",
-                  "Comfortable, air-conditioned vehicles",
-                  "Professional drivers",
-                  "Flexible scheduling",
+                  "Disponible pour tous les clients",
+                  "Réception ouverte jour et nuit",
+                  "Personnel professionnel et attentif",
+                  "Assistance en français et anglais",
                 ].map((item) => (
                   <li key={item} className="flex items-center gap-3">
                     <div className="w-5 h-5 rounded-full bg-primary flex items-center justify-center">

@@ -8,50 +8,50 @@ import restaurantImage from "@/assets/restaurant.jpg";
 const features = [
   {
     icon: Leaf,
-    title: "Fresh Ingredients",
-    description: "Locally sourced, seasonal produce from Casamance region",
+    title: "Ingrédients Frais",
+    description: "Produits locaux et de saison de la région de Casamance",
   },
   {
     icon: Award,
-    title: "Expert Chefs",
-    description: "Culinary masters blending African and French traditions",
+    title: "Chefs Experts",
+    description: "Maîtres culinaires alliant traditions africaines et françaises",
   },
   {
     icon: Wine,
-    title: "Full Bar",
-    description: "Carefully curated selection of wines and cocktails",
+    title: "Bar Complet",
+    description: "Sélection soigneusement choisie de vins et cocktails",
   },
   {
     icon: Clock,
-    title: "All-Day Dining",
-    description: "Breakfast, lunch, and dinner served daily",
+    title: "Service Toute la Journée",
+    description: "Petit-déjeuner, déjeuner et dîner servis quotidiennement",
   },
 ];
 
 const menuHighlights = [
   {
-    category: "Starters",
+    category: "Entrées",
     items: [
-      "Fresh Garden Salad with Local Herbs",
-      "Grilled Prawns with Citrus Sauce",
-      "Traditional Senegalese Soup",
+      "Salade Fraîche du Jardin aux Herbes Locales",
+      "Crevettes Grillées à la Sauce Citron",
+      "Soupe Traditionnelle Sénégalaise",
     ],
   },
   {
-    category: "Main Courses",
+    category: "Plats Principaux",
     items: [
-      "Thieboudienne - Classic Senegalese Fish & Rice",
-      "Grilled Chicken with African Spices",
-      "Pan-Seared Fish with Garden Vegetables",
-      "Tender Lamb Tagine",
+      "Thieboudienne - Poisson et Riz Sénégalais Classique",
+      "Poulet Grillé aux Épices Africaines",
+      "Poisson Poêlé aux Légumes du Jardin",
+      "Agneau Tendre en Tajine",
     ],
   },
   {
     category: "Desserts",
     items: [
-      "Fresh Tropical Fruit Platter",
-      "Chocolate Fondant with Vanilla Ice Cream",
-      "Mango Crème Brûlée",
+      "Plateau de Fruits Tropicaux Frais",
+      "Fondant au Chocolat à la Glace Vanille",
+      "Crème Brûlée à la Mangue",
     ],
   },
 ];
@@ -128,27 +128,27 @@ const Restaurant = () => {
               className="space-y-6"
             >
               <h2 className="heading-section">
-                A Fusion of Flavors
+                Une Fusion de Saveurs
               </h2>
               <div className="space-y-4 text-muted-foreground text-body-lg">
                 <p>
-                  Our restaurant offers a unique dining experience that celebrates the rich 
-                  culinary heritage of Senegal while incorporating elegant French techniques. 
-                  Every dish tells a story of our land, our culture, and our passion for food.
+                  Notre restaurant offre une expérience culinaire unique qui célèbre le riche 
+                  patrimoine culinaire du Sénégal tout en incorporant d'élégantes techniques françaises. 
+                  Chaque plat raconte une histoire de notre terre, notre culture et notre passion pour la cuisine.
                 </p>
                 <p>
-                  From fresh morning pastries and continental breakfast to exquisite evening 
-                  dinners, our chef creates memorable meals using the finest local ingredients. 
-                  Our fresh salads, high-quality meats, and signature Senegalese dishes are 
-                  prepared with love and served with pride.
+                  Des pâtisseries fraîches du matin et petit-déjeuner continental aux exquis 
+                  dîners du soir, notre chef crée des repas mémorables en utilisant les meilleurs ingrédients locaux. 
+                  Nos salades fraîches, viandes de haute qualité et plats sénégalais signature sont 
+                  préparés avec amour et servis avec fierté.
                 </p>
               </div>
               <div className="pt-4">
-                <h4 className="font-serif text-lg font-semibold mb-3">Opening Hours</h4>
+                <h4 className="font-serif text-lg font-semibold mb-3">Heures d'Ouverture</h4>
                 <ul className="space-y-2 text-muted-foreground">
-                  <li>Breakfast: 7:00 AM - 10:30 AM</li>
-                  <li>Lunch: 12:00 PM - 3:00 PM</li>
-                  <li>Dinner: 7:00 PM - 10:30 PM</li>
+                  <li>Petit-déjeuner : 7h00 - 10h30</li>
+                  <li>Déjeuner : 12h00 - 15h00</li>
+                  <li>Dîner : 19h00 - 22h30</li>
                 </ul>
               </div>
             </motion.div>
@@ -172,8 +172,8 @@ const Restaurant = () => {
       <section className="section-padding bg-primary">
         <div className="container-hotel">
           <SectionHeading
-            title="Menu Highlights"
-            subtitle="A glimpse of our culinary offerings"
+            title="Points Forts du Menu"
+            subtitle="Un aperçu de nos offres culinaires"
             light
           />
           
@@ -208,7 +208,7 @@ const Restaurant = () => {
             className="text-center mt-12"
           >
             <Link to="/contact" className="btn-accent">
-              Make a Reservation
+              Faire une Réservation
             </Link>
           </motion.div>
         </div>

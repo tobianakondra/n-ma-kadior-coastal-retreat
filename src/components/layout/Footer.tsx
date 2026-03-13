@@ -10,8 +10,8 @@ export function Footer() {
           <div className="space-y-4">
             <h3 className="font-serif text-2xl font-semibold">Hôtel Néma Kadior</h3>
             <p className="text-primary-foreground/80 leading-relaxed">
-              Your oasis of tranquility in the heart of Ziguinchor. Experience authentic 
-              Senegalese hospitality with modern comfort.
+              Votre oasis de tranquillité au cœur de Ziguinchor. Découvrez l'hospitalité 
+              sénégalaise authentique avec un confort moderne.
             </p>
             <div className="flex gap-4 pt-2">
               <a href="#" aria-label="Facebook" className="hover:opacity-80 transition-opacity">
@@ -28,15 +28,21 @@ export function Footer() {
 
           {/* Quick Links */}
           <div className="space-y-4">
-            <h4 className="font-serif text-lg font-semibold">Quick Links</h4>
+            <h4 className="font-serif text-lg font-semibold">Liens Rapides</h4>
             <ul className="space-y-2">
-              {["Rooms", "Services", "Restaurant", "About", "Contact"].map((link) => (
-                <li key={link}>
+              {[
+                { label: "Chambres", path: "rooms" },
+                { label: "Services", path: "services" },
+                { label: "Restaurant", path: "restaurant" },
+                { label: "À Propos", path: "about" },
+                { label: "Contact", path: "contact" }
+              ].map((link) => (
+                <li key={link.path}>
                   <Link
-                    to={`/${link.toLowerCase()}`}
+                    to={`/${link.path}`}
                     className="text-primary-foreground/80 hover:text-primary-foreground transition-colors"
                   >
-                    {link}
+                    {link.label}
                   </Link>
                 </li>
               ))}
@@ -45,7 +51,7 @@ export function Footer() {
 
           {/* Contact Info */}
           <div className="space-y-4">
-            <h4 className="font-serif text-lg font-semibold">Contact Us</h4>
+            <h4 className="font-serif text-lg font-semibold">Nous Contacter</h4>
             <ul className="space-y-3">
               <li className="flex items-start gap-3">
                 <MapPin size={18} className="mt-0.5 shrink-0" />
@@ -68,16 +74,16 @@ export function Footer() {
             </ul>
           </div>
 
-          {/* Airport Shuttle */}
+          {/* Our Services */}
           <div className="space-y-4">
-            <h4 className="font-serif text-lg font-semibold">Airport Shuttle</h4>
-            <p className="text-primary-foreground/80 leading-relaxed">
-              Complimentary airport pick-up and drop-off service available for all guests.
-              Contact us to arrange your transfer.
-            </p>
-            <Link to="/contact" className="inline-block btn-accent text-sm">
-              Arrange Transfer
-            </Link>
+            <h4 className="font-serif text-lg font-semibold">Nos Services</h4>
+            <ul className="space-y-2">
+              <li className="text-primary-foreground/80">Service 24h/24</li>
+              <li className="text-primary-foreground/80">Piscine extérieure</li>
+              <li className="text-primary-foreground/80">Restaurant sur place</li>
+              <li className="text-primary-foreground/80">Wifi gratuit</li>
+              <li className="text-primary-foreground/80">Parking disponible</li>
+            </ul>
           </div>
         </div>
 
@@ -85,14 +91,14 @@ export function Footer() {
         <div className="mt-12 pt-8 border-t border-primary-foreground/20">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             <p className="text-primary-foreground/60 text-sm">
-              © {new Date().getFullYear()} Hôtel Néma Kadior. All rights reserved.
+              © {new Date().getFullYear()} Hôtel Néma Kadior. Tous droits réservés.
             </p>
             <div className="flex gap-6 text-sm text-primary-foreground/60">
               <a href="#" className="hover:text-primary-foreground transition-colors">
-                Privacy Policy
+                Politique de Confidentialité
               </a>
               <a href="#" className="hover:text-primary-foreground transition-colors">
-                Terms of Service
+                Conditions d'Utilisation
               </a>
             </div>
           </div>

@@ -1,27 +1,27 @@
 import { motion } from "framer-motion";
-import { Waves, TreePalm, UtensilsCrossed, Plane } from "lucide-react";
+import { Waves, TreePalm, UtensilsCrossed, Clock } from "lucide-react";
 import { SectionHeading } from "../ui/SectionHeading";
 
 const highlights = [
   {
     icon: Waves,
-    title: "Swimming Pool",
-    description: "Relax by our refreshing outdoor pool surrounded by tropical gardens.",
+    title: "Piscine",
+    description: "Détendez-vous au bord de notre piscine extérieure entourée de jardins tropicaux.",
   },
   {
     icon: TreePalm,
-    title: "Lush Gardens",
-    description: "Stroll through beautifully landscaped gardens and serene outdoor spaces.",
+    title: "Jardins Luxuriants",
+    description: "Promenez-vous dans nos jardins magnifiquement aménagés et espaces extérieurs sereins.",
   },
   {
     icon: UtensilsCrossed,
-    title: "Fine Dining",
-    description: "Savor African-inspired French cuisine at our on-site restaurant.",
+    title: "Gastronomie",
+    description: "Savourez une cuisine française d'inspiration africaine dans notre restaurant.",
   },
   {
-    icon: Plane,
-    title: "Free Shuttle",
-    description: "Complimentary airport pick-up and drop-off for all our guests.",
+    icon: Clock,
+    title: "Service 24h/24",
+    description: "Réception et assistance disponibles à toute heure pour votre confort.",
   },
 ];
 
@@ -30,8 +30,8 @@ export function Highlights() {
     <section className="section-padding bg-secondary">
       <div className="container-hotel">
         <SectionHeading
-          title="Hotel Highlights"
-          subtitle="Discover the amenities that make your stay exceptional"
+          title="Points Forts de l'Hôtel"
+          subtitle="Découvrez les équipements qui rendent votre séjour exceptionnel"
         />
         
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
